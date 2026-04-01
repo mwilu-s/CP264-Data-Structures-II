@@ -1,0 +1,71 @@
+/**
+ * -------------------------------------
+ * @file  testing.txt
+ * Assignment 1 Sample Test Results
+ * -------------------------------------
+ * @author Mwilu Siakachoma, 169107092, siak7092@mylaurier.ca
+ *
+ * @version 2026-01-23
+ *
+ * -------------------------------------
+ */
+
+ ------------------
+Test: date_convert
+
+date_convert(1012000) -> 20000101
+date_convert(5012025) -> 20250105
+date_convert(12122000) -> 20001212
+
+------------------
+Test: falling_time
+
+falling_time(0) -> 0
+falling_time(425) -> 9
+falling_time(10000) -> 45
+
+------------------
+Test: feet_to_acres
+
+feet_to_acres(0) -> 0.000000
+feet_to_acres(43560) -> 1.000000
+feet_to_acres(125000) -> 2.869605
+
+------------------
+Test: hypotenuse
+
+hypotenuse(0.000000, 0.000000) -> 0.000000
+hypotenuse(1.000000, 1.000000) -> 2.000000
+hypotenuse(3.000000, 4.000000) -> 25.000000
+
+------------------
+Test: leap_year
+
+leap_year(1900) -> false
+leap_year(1996) -> true
+leap_year(1997) -> false
+leap_year(2000) -> true
+
+------------------
+Test: mow_lawn
+
+mow_lawn(1.000000, 1.000000, 1.000000) -> 1.000000
+mow_lawn(10.000000, 40.000000, 1.000000) -> 400.000000
+mow_lawn(10.000000, 40.000000, 2.500000) -> 160.000000
+
+------------------
+Test: sum_even
+
+sum_even(0) -> 0
+sum_even(1) -> 0
+sum_even(5) -> 6
+sum_even(6) -> 12
+
+------------------
+Test: sum_partial_harmonic
+
+sum_partial_harmonic(0) -> 0.000000
+sum_partial_harmonic(1) -> 1.000000
+sum_partial_harmonic(5) -> 2.283333
+sum_partial_harmonic(6) -> 2.450000
+ 

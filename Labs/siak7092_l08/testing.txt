@@ -1,0 +1,68 @@
+/** @file  testing.txt
+ * Lab 8 Test Results File
+ * -------------------------------------
+ * @author Mwilu Siakachoma, 169107092, siak7092@mylaurier.ca
+ *
+ * @version 2026-03-13
+ *
+ * -------------------------------------
+ */
+
+ ===========================================
+array[]: {11, 7, 15, 6, 9, 12, 18, 8, }
+-------------------------------------------
+Testing min_heap
+-------------------------------------------
+min_heap *source = min_heap_initialize(8)
+-------------------------------------------
+min_heap_print(source)
+capacity: 8, count: 0
+values: {}
+min_heap_empty(source): true
+min_heap_full(source): false
+min_heap_valid(source): true
+-------------------------------------------
+inserted = min_heap_insert(source, 11)
+inserted = min_heap_insert(source, 7)
+inserted = min_heap_insert(source, 15)
+inserted = min_heap_insert(source, 6)
+inserted = min_heap_insert(source, 9)
+inserted = min_heap_insert(source, 12)
+inserted = min_heap_insert(source, 18)
+inserted = min_heap_insert(source, 8)
+min_heap_print(source)
+capacity: 8, count: 8
+values: {6, 7, 12, 8, 9, 15, 18, 11, }
+-------------------------------------------
+min_heap_empty(source): false
+min_heap_full(source): true
+min_heap_valid(source): true
+-------------------------------------------
+Remove all data from heap:
+removed = min_heap_remove(source, &value) -> value: 6
+removed = min_heap_remove(source, &value) -> value: 7
+removed = min_heap_remove(source, &value) -> value: 8
+removed = min_heap_remove(source, &value) -> value: 9
+removed = min_heap_remove(source, &value) -> value: 11
+removed = min_heap_remove(source, &value) -> value: 12
+removed = min_heap_remove(source, &value) -> value: 15
+removed = min_heap_remove(source, &value) -> value: 18
+-------------------------------------------
+min_heap_heapify(source, values, 8)
+min_heap_print(source)
+capacity: 8, count: 8
+values: {6, 7, 12, 8, 9, 15, 18, 11, }
+-------------------------------------------
+replaced = min_heap_replace(source, 13, &value)
+value: 6
+min_heap_print(source)
+capacity: 8, count: 8
+values: {7, 8, 12, 11, 9, 15, 18, 13, }
+-------------------------------------------
+min_heap_valid(source): true
+-------------------------------------------
+min_heap_sort(array, 8)
+after sorting: {6, 7, 8, 9, 11, 12, 15, 18, }
+-------------------------------------------
+min_heap_free(&source)
+source: 00000000

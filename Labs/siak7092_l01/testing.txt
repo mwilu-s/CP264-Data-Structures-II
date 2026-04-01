@@ -1,0 +1,44 @@
+/**
+ * -------------------------------------
+ * @file  testing.txt
+ * -------------------------------------
+ * @author Mwilu Siakachoma, 169107092, siak7092@mylaurier.ca
+ *
+ * @version 2026-01-20
+ *
+ * -------------------------------------
+ */
+Results:
+
+Program Parameters:
+
+  No user parameters specified.
+
+  Argument 0 is a system default, and is always passed to the main program.
+  Argument 0 is the path and name of the executable file.
+
+  argc: 1
+  argv[0] = "C:\Users\mwilu\OneDrive\Desktop\Semester 2 -- Year 2\CP264\Workspace\siak7092_l01\Debug\siak7092_l01.exe"
+  
+  
+  Program Parameters:
+
+  argc: 4
+
+  argv[0] = "C:\Users\mwilu\OneDrive\Desktop\Semester 2 -- Year 2\CP264\Workspace\siak7092_l01\Debug\siak7092_l01.exe"
+  argv[1] = "A"
+  argv[2] = "1"
+  argv[3] = "some strings"
+  
+  
+  Program Parameters:
+
+  argc: 5
+
+  argv[0] = "C:\Users\mwilu\OneDrive\Desktop\Semester 2 -- Year 2\CP264\Workspace\siak7092_l01\Debug\siak7092_l01.exe"
+  argv[1] = "B"
+  argv[2] = "2"
+  argv[3] = "some"
+  argv[4] = "strings"
+  
+

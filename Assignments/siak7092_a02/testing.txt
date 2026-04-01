@@ -1,0 +1,88 @@
+/**
+ * -------------------------------------
+ * @file  testing.txt
+ * Assignment 2 Sample Test Results
+ * -------------------------------------
+ * @author Mwilu Siakachoma, 169107092, siak7092@mylaurier.ca
+ *
+ * @version 2026-02-06
+ *
+ * -------------------------------------
+ */
+===========================================
+Test food
+
+-------------------------------------------
+Test: origins_menu()
+
+Origins
+ 0: Canadian
+ 1: Chinese
+ 2: Indian
+ 3: Ethiopian
+ 4: Mexican
+ 5: Greek
+ 6: Japanese
+ 7: Italian
+ 8: American
+ 
+-------------------------------------------
+Test: food_init(&source, "pizza", 7, false, 650)
+
+-------------------------------------------
+Test: food_string(source):
+
+source:
+Name:       pizza
+Origin:     Italian
+Vegetarian: false
+Calories:   650
+
+-------------------------------------------
+Test: food_copy(&target, &source):
+
+target:
+Name:       pizza
+Origin:     Italian
+Vegetarian: false
+Calories:   650
+
+-------------------------------------------
+Test: food_init(&target, "chirashi don", 6, false, 600)
+
+target:
+Name:       chirashi don
+Origin:     Japanese
+Vegetarian: false
+Calories:   600
+
+Test: result = food_compare(&source, &source):
+result: 0
+Test: result = food_compare(&source, &target):
+result: 1
+Test: result = food_compare(&target, &source):
+result: -1
+-------------------------------------------
+Test: food_key(&source):
+
+pizza, Italian
+-------------------------------------------
+Test: food_hash(&source):
+
+hash: 558
+
+===========================================
+Test food_utilities
+
+-------------------------------------------
+Test: food_read(&source, "chirashi don|6|false|600"):
+
+source:
+Name:       chirashi don
+Origin:     Japanese
+Vegetarian: false
+Calories:   600
+
+-------------------------------------------
+Test: foods_read(fp, &all_foods):
+(file: "foods.txt")

@@ -1,0 +1,163 @@
+/**
+ * -------------------------------------
+ * @file  testing.txt
+ * Lab 6 Test Results File
+ * -------------------------------------
+ * @author Mwilu Siakachoma, 169107092, siak7092@mylaurier.ca
+ *
+ * @version 2026-02-27
+ *
+ * -------------------------------------
+ */
+
+-------------------------------------
+Initialize stack
+
+-------------------------------------
+Initialize queue
+ 
+ 
+ ===========================================
+Testing stack_linked
+-------------------------------------------
+source = stack_initialize():
+stack_print(source)
+-------------------------------------------
+stack_empty(source): true
+-------------------------------------------
+stack_push(source, 2)
+stack_push(source, 4)
+stack_push(source, 1)
+stack_push(source, 7)
+stack_push(source, 4)
+stack_push(source, 2)
+stack_push(source, 9)
+stack_push(source, 3)
+stack_push(source, 6)
+stack_push(source, 6)
+stack_push(source, 8)
+stack_print(source)
+8
+6
+6
+3
+9
+2
+4
+7
+1
+4
+2
+-------------------------------------------
+stack_empty(source): false
+-------------------------------------------
+stack_peek(source, &item)
+item: 8
+-------------------------------------------
+stack_split_alt(target1, target2, source);
+stack_print(source)
+stack_print(target1)
+2
+1
+4
+9
+6
+8
+stack_print(target2)
+4
+7
+2
+3
+6
+stack_combine(source, target1, target2)
+stack_print(target1)
+stack_print(target2)
+stack_print(source)
+8
+6
+6
+3
+9
+2
+4
+7
+1
+4
+2
+-------------------------------------------
+stack_copy(&target1, source)
+stack_print(target1)
+2
+4
+1
+7
+4
+2
+9
+3
+6
+6
+8
+-------------------------------------------
+stack_equal(source, target1): false
+stack_pop(target1, &item)
+stack_equal(source, target1): false
+-------------------------------------------
+stack_destroy(&target1)
+target1 == NULL: true
+-------------------------------------------
+stack_pop(source, &item)
+  item: 8
+stack_pop(source, &item)
+  item: 6
+stack_pop(source, &item)
+  item: 6
+stack_pop(source, &item)
+  item: 3
+stack_pop(source, &item)
+  item: 9
+stack_pop(source, &item)
+  item: 2
+stack_pop(source, &item)
+  item: 4
+stack_pop(source, &item)
+  item: 7
+stack_pop(source, &item)
+  item: 1
+stack_pop(source, &item)
+  item: 4
+stack_pop(source, &item)
+  item: 2
+
+stack_print(source)
+===========================================
+Testing queue_linked
+-------------------------------------------
+source = queue_initialize():
+queue_print(&source)
+-------------------------------------------
+queue_empty(&source): true
+-------------------------------------------
+queue_insert(&source, 2)
+queue_insert(&source, 4)
+queue_insert(&source, 1)
+queue_insert(&source, 7)
+queue_insert(&source, 4)
+queue_insert(&source, 2)
+queue_insert(&source, 9)
+queue_insert(&source, 3)
+queue_insert(&source, 6)
+queue_insert(&source, 6)
+queue_insert(&source, 8)
+queue_print(&source)
+4
+3551340
+1
+1094795601
+7
+977485160
+1934974010
+1513051439
+1634759531
+1733247297
+1769096293

@@ -1,0 +1,22 @@
+# Eclipse CDT project files
+.project
+.cproject
+.settings/
+.metadata/
+ 
+# C compiled files
+*.o
+*.out
+*.exe
+*.a
+*.so
+*.dll
+ 
+# Build directories
+Debug/
+Release/
+bin/
+ 
+# OS files
+.DS_Store
+Thumbs.db

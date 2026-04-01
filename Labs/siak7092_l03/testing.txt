@@ -1,0 +1,55 @@
+/**
+ * -------------------------------------
+ * @file  testing.txt
+ * Lab 3 Test Results File
+ * -------------------------------------
+ * @author Mwilu Siakachoma, 169107092, siak7092@mylaurier.ca
+ *
+ * @version 2026-01-30
+ *
+ * -------------------------------------
+ */
+------------------
+Task 1
+
+Test: sum_integers
+
+Enter integers, one per line: 4
+8
+9
+10
+54
+
+h
+Sum: 85
+------------------
+Task 2
+
+Test: sum_three_integers
+
+Enter three comma-separated integers: The integers were not properly entered.
+Enter three comma-separated integers: 3,6,-8
+Sum: 1
+
+---------------
+Task 3
+
+Test: int_array_read
+
+Enter 4 values for an array of int.
+Value for index 0: 7
+Value for index 1: 2
+Value for index 2: j
+Not a valid integer
+Value for index 2: t
+Not a valid integer
+Value for index 2: 5
+Value for index 3: s
+Not a valid integer
+Value for index 3: s
+Not a valid integer
+Value for index 3: 
+a
+Not a valid integer
+Value for index 3: -10
+{7, 2, 5, -10}

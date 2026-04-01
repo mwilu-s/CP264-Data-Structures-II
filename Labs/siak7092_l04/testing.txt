@@ -1,0 +1,47 @@
+/**
+ * -------------------------------------
+ * @file  testing.txt
+ * Lab 4 Test Results File
+ * -------------------------------------
+ * @author Mwilu Siakachoma, 169107092, siak7092@mylaurier.ca
+ *
+ * @version 2026-02-06
+ *
+ * -------------------------------------
+ */
+
+strings_with_substring(data, "first") with data:
+capacity: 4
+lines: 4
+strings:
+first line
+second line
+third line
+last line
+
+strings_with_substring(data, "third") with data:
+capacity: 4
+lines: 4
+strings:
+first line
+second line
+third line
+last line
+
+strings_with_substring(data, "line") with data:
+capacity: 4
+lines: 4
+strings:
+first line
+second line
+third line
+last line
+
+strings_with_substring(data, "x") with data:
+capacity: 4
+lines: 4
+strings:
+first line
+second line
+third line
+last line

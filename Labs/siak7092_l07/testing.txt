@@ -1,0 +1,92 @@
+/** @file  testing.txt
+ * Lab 7 Test Results File
+ * -------------------------------------
+ * @author Mwilu Siakachoma, 169107092, siak7092@mylaurier.ca
+ *
+ * @version 2026-03-06
+ *
+ * -------------------------------------
+ */
+
+ ===========================================
+Testing bst_linked
+-------------------------------------------
+source = bst_initialize():
+bst_print(source)
+  count: 0, height: 0, items:
+{}
+-------------------------------------------
+bst_empty(source): true
+-------------------------------------------
+bst_insert(source, 11)
+bst_insert(source, 7)
+bst_insert(source, 6)
+bst_insert(source, 9)
+bst_insert(source, 8)
+bst_insert(source, 15)
+bst_insert(source, 12)
+bst_insert(source, 18)
+bst_print(source)
+  count: 8, height: 4, items:
+{11, 7, 6, 9, 8, 15, 12, 18, }
+-------------------------------------------
+bst_empty(source): false
+-------------------------------------------
+bst_count(source): 8
+-------------------------------------------
+
+other tests here
+
+bst_retrieve(source, 9, &item): true
+item: 9
+-------------------------------------------
+bst_inorder(source, items)
+inorder: {6, 7, 8, 9, 11, 12, 15, 18}
+-------------------------------------------
+bst_preorder(source, items)
+preorder: {11, 7, 6, 9, 8, 15, 12, 18}
+-------------------------------------------
+bst_postorder(source, items)
+postorder: {6, 8, 9, 7, 12, 18, 15, 11}
+-------------------------------------------
+bst_min(source, &item): true
+min item: 6
+bst_max(source, &item): true
+max item: 18
+-------------------------------------------
+bst_leaf_count(source): 4
+bst_one_child_count(source): 1
+bst_two_child_count(source): 3
+bst_node_counts(source, &zero, &one, &two)
+zero: 4, one: 1, two: 3
+-------------------------------------------
+bst_balanced(source): true
+bst_valid(source): true
+-------------------------------------------
+bst_copy(&copy, source): true
+bst_print(copy)
+  count: 8, height: 4, items:
+{11, 7, 6, 9, 8, 15, 12, 18, }
+bst_equal(copy, source): true
+-------------------------------------------
+bst_remove(source, 8, &item): true
+removed item: 8
+bst_print(source)
+  count: 7, height: 3, items:
+{11, 7, 6, 9, 15, 12, 18, }
+bst_count(source): 7
+bst_valid(source): true
+-------------------------------------------
+bst_remove(source, 7, &item): true
+removed item: 7
+bst_print(source)
+  count: 6, height: 3, items:
+{11, 6, 9, 15, 12, 18, }
+bst_count(source): 6
+bst_valid(source): true
+-------------------------------------------
+bst_equal(copy, source): false
+-------------------------------------------
+-------------------------------------------
+bst_destroy(&source)
+ 

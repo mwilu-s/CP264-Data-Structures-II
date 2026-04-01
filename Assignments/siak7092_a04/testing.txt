@@ -1,0 +1,134 @@
+/** @file  testing.txt
+ * Assignment 4 sample testing
+ * -------------------------------------
+ * @author Mwilu Siakachoma, 169107092, siak7092@mylaurier.ca
+ *
+ * @version 2026-03-13
+ *
+ * -------------------------------------
+ */
+===========================================
+Testing pq_linked
+-------------------------------------------
+source = pq_initialize():
+pq_print(source)
+-------------------------------------------
+pq_empty(source): true
+-------------------------------------------
+pq_insert(source, 2)
+pq_insert(source, 4)
+pq_insert(source, 1)
+pq_insert(source, 7)
+pq_insert(source, 4)
+pq_insert(source, 2)
+pq_insert(source, 9)
+pq_insert(source, 3)
+pq_insert(source, 6)
+pq_insert(source, 6)
+pq_insert(source, 8)
+pq_print(source)
+9
+8
+7
+6
+6
+4
+4
+3
+2
+2
+1
+-------------------------------------------
+pq_empty(source): false
+-------------------------------------------
+pq_peek(source, &item)
+item: 9
+-------------------------------------------
+pq_initialize(&target, 9):
+pq_copy(&target, source)
+pq_print(target)
+9
+8
+7
+6
+6
+4
+4
+3
+2
+2
+1
+-------------------------------------------
+pq_equal(source, &target): true
+pq_remove(&target, &item)
+pq_equal(source, &target): false
+-------------------------------------------
+pq_remove(source, &item)
+  item: 9
+pq_remove(source, &item)
+  item: 8
+pq_remove(source, &item)
+  item: 7
+pq_remove(source, &item)
+  item: 6
+pq_remove(source, &item)
+  item: 6
+pq_remove(source, &item)
+  item: 4
+pq_remove(source, &item)
+  item: 4
+pq_remove(source, &item)
+  item: 3
+pq_remove(source, &item)
+  item: 2
+pq_remove(source, &item)
+  item: 2
+pq_remove(source, &item)
+  item: 1
+
+pq_print(source)
+-------------------------------------------
+pq_destroy(&source)
+===========================================
+Testing list_linked
+-------------------------------------------
+list_linked *source = list_initialize():
+list_print(source)
+-------------------------------------------
+list_empty(source): true
+-------------------------------------------
+list_append(source, 2)
+list_append(source, 4)
+list_append(source, 1)
+list_append(source, 7)
+list_append(source, 4)
+list_append(source, 2)
+list_append(source, 9)
+list_append(source, 3)
+list_append(source, 6)
+list_append(source, 6)
+list_append(source, 8)
+list_print(&source)
+2
+4
+1
+7
+4
+2
+9
+3
+6
+6
+8
+-------------------------------------------
+list_empty(source): false
+-------------------------------------------
+list_peek(&source, &item)
+item: 2
+-------------------------------------------
+
+other tests here
+
+-------------------------------------------
+list_destroy(&source)
+ 
